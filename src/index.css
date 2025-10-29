@@ -1,0 +1,115 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&display=swap');
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* Escola Rui Barbosa Design System - Azul Institucional + Branco */
+
+@layer base {
+  :root {
+    /* Core institutional colors */
+    --background: 0 0% 100%;
+    --foreground: 207 28% 15%;
+
+    --card: 0 0% 100%;
+    --card-foreground: 207 28% 15%;
+
+    --popover: 0 0% 100%;
+    --popover-foreground: 207 28% 15%;
+
+    /* Institutional blue - trust, technology, professionalism */
+    --primary: 207 100% 36%;
+    --primary-foreground: 0 0% 100%;
+    --primary-hover: 207 100% 30%;
+    --primary-light: 207 90% 95%;
+
+    /* Secondary - soft grays for backgrounds */
+    --secondary: 210 17% 96%;
+    --secondary-foreground: 207 28% 15%;
+
+    --muted: 210 17% 96%;
+    --muted-foreground: 207 15% 45%;
+
+    --accent: 207 100% 36%;
+    --accent-foreground: 0 0% 100%;
+
+    --destructive: 0 84.2% 60.2%;
+    --destructive-foreground: 0 0% 100%;
+
+    --border: 214 20% 90%;
+    --input: 214 20% 90%;
+    --ring: 207 100% 36%;
+
+    --radius: 0.75rem;
+
+    --sidebar-background: 0 0% 98%;
+
+    --sidebar-foreground: 240 5.3% 26.1%;
+
+    --sidebar-primary: 240 5.9% 10%;
+
+    --sidebar-primary-foreground: 0 0% 98%;
+
+    --sidebar-accent: 240 4.8% 95.9%;
+
+    --sidebar-accent-foreground: 240 5.9% 10%;
+
+    --sidebar-border: 220 13% 91%;
+
+    --sidebar-ring: 217.2 91.2% 59.8%;
+    
+    /* Gradients for depth and visual interest */
+    --gradient-hero: linear-gradient(135deg, hsl(207 100% 36%), hsl(207 100% 45%));
+    --gradient-subtle: linear-gradient(180deg, hsl(0 0% 100%), hsl(210 17% 98%));
+    
+    /* Shadows for elevation */
+    --shadow-sm: 0 1px 2px 0 rgb(0 0 0 / 0.05);
+    --shadow-md: 0 4px 6px -1px rgb(0 0 0 / 0.1);
+    --shadow-lg: 0 10px 15px -3px rgb(0 0 0 / 0.1);
+    --shadow-xl: 0 20px 25px -5px rgb(0 0 0 / 0.1);
+    
+    /* Transitions */
+    --transition-smooth: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+  }
+}
+
+@layer base {
+  * {
+    @apply border-border;
+  }
+
+  body {
+    @apply bg-background text-foreground font-['Inter',sans-serif] antialiased;
+  }
+
+  h1, h2, h3, h4, h5, h6 {
+    @apply font-semibold tracking-tight;
+  }
+
+  h1 {
+    @apply text-4xl md:text-5xl lg:text-6xl;
+  }
+
+  h2 {
+    @apply text-3xl md:text-4xl lg:text-5xl;
+  }
+
+  h3 {
+    @apply text-2xl md:text-3xl;
+  }
+}
+
+@layer utilities {
+  .gradient-hero {
+    background: var(--gradient-hero);
+  }
+
+  .gradient-subtle {
+    background: var(--gradient-subtle);
+  }
+
+  .transition-smooth {
+    transition: var(--transition-smooth);
+  }
+}
